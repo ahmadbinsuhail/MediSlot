@@ -107,6 +107,7 @@ public class AccountController : Controller
             await _db.SaveChangesAsync();
         }
 
+<<<<<<< HEAD
         // The main admin signs in directly with these credentials, without an OTP
         if (user.Email == "admin@medislot.com" && vm.Password == "Admin@123" && user.Role == "Admin")
         {
@@ -115,6 +116,8 @@ public class AccountController : Controller
             return RedirectToAction("Dashboard", "Admin");
         }
 
+=======
+>>>>>>> 52644e5965c5a9521b2126bca38684fee1f37aae
         // 2FA: require a 6-digit email OTP before completing sign-in
         var (token, code) = await _loginOtp.StartAsync(user, vm.ReturnUrl);
         if (token == null)

@@ -1,0 +1,26 @@
+# .NET build files
+bin/
+obj/
+.vs/
+
+# Local databases
+*.db
+*.db-shm
+*.db-wal
+
+# Private application data
+App_Data/
+
+# Secrets
+.env
+.env.*
+secrets.json
+appsettings.Development.json
+
+# Visual Studio files
+*.user
+*.suo
+
+# OS files
+.DS_Store
+Thumbs.db
