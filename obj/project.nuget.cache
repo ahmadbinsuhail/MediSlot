@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "mw3zIPambnk=",
+  "dgSpecHash": "wZik7tvCKzc=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Support\\Desktop\\MediSlot\\MediSlot.csproj",
+  "projectFilePath": "D:\\MediSlot\\medislot backup\\MediSlot\\MediSlot.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Support\\.nuget\\packages\\microsoft.data.sqlite.core\\8.0.11\\microsoft.data.sqlite.core.8.0.11.nupkg.sha512",
     "C:\\Users\\Support\\.nuget\\packages\\microsoft.entityframeworkcore\\8.0.11\\microsoft.entityframeworkcore.8.0.11.nupkg.sha512",

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MediSlot")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0e0a6721cdde50e9e6551a4ec850b66d6c252b3b")]
 [assembly: System.Reflection.AssemblyProductAttribute("MediSlot")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MediSlot")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
